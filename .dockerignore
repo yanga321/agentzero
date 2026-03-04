@@ -1,0 +1,9 @@
+.git
+.github
+.phpunit.cache
+coverage
+vendor
+tests
+phpunit.xml
+phpstan.neon
+composer.lock
